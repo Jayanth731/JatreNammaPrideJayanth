@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "760814285121",
+    "project_id": "jatrenamma-4f36f",
+    "storage_bucket": "jatrenamma-4f36f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:760814285121:android:85f7aa6fa87e75d86371c0",
+        "android_client_info": {
+          "package_name": "com.example.jatrenammapridejayanth"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA4Bd_-A7hHu0QW0fUmTi1CNpm4mwQXBmU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
