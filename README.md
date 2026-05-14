@@ -23,11 +23,3 @@ Jatre – Namma Pride is an Android application developed for smart village fest
 * Google Maps API
 * XML
 * Generative AI Tools
-
-## Screenshots
-
-(Add your app screenshots here)
-
-## GitHub Repository
-
-https://github.com/Jayanth731/JatreNammaPrideJayanth
